@@ -1,0 +1,20 @@
+[package]
+name = "solana-counter"
+version = "0.1.0"
+edition = "2021"
+description = "Простая Solana-программа Counter (native, без Anchor)"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+# Основной крейт для написания on-chain программ Solana
+solana-program = "2.2"
+# Сериализация/десериализация данных аккаунтов и инструкций
+borsh = "1"
+
+# Для запуска интеграционных тестов с solana-program-test (на Linux/WSL или с установленным OpenSSL):
+# [dev-dependencies]
+# solana-program-test = "2.2"
+# solana-sdk = "2.2"
+# tokio = { version = "1", features = ["full"] }
