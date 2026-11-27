@@ -1,8 +1,18 @@
-# Simple Vault (Solana / Anchor 0.31.1) — Недели 8–14
+# Solana — Учебные проекты (Недели 1–5 и 8–14)
 
-Последовательная реализация учебного проекта **Simple Vault** (`students-vault-card`) по неделям, от базового контракта до интеграции с Raydium CLMM и веб-интерфейса (включая все 12 практических заданий в финальной версии).
+Последовательная реализация учебных заданий по разработке на Solana (Rust, Native Solana, Anchor 0.31.1, PDA, Token-2022, Simple Vault, Raydium CLMM и Web UI).
 
-## Структура по неделям
+## Недели 1–5 — Основы Solana
+
+| Папка | Неделя | Что реализовано |
+|---|---|---|
+| `week-01-rust-pubkey-cli/` | Неделя 1 | CLI-утилита на Rust (`solana-pubkey-cli`) для проверки Pubkey и вычисления PDA (`inspect`, `is-pda`, `find-pda`) |
+| `week-02-native-counter/` | Неделя 2 | Нативная Solana-программа счётчика на Rust без Anchor (`Initialize`, `Increment`, `Reset`) + TS-клиент |
+| `week-03-anchor-counter/` | Неделя 3 | Программа счётчика на Anchor Framework (`anchor-counter`) + тесты |
+| `week-04-user-profile-pda/` | Неделя 4 | Anchor-программа `user-profile-pda` — PDA-профили пользователей (`create_profile`, `update_profile`, `delete_profile`) |
+| `week-05-token-2022-manager/` | Неделя 5 | TypeScript SDK/CLI и Rust CLI для работы с Token-2022 (`spl-token-2022`) и Token Metadata Extension |
+
+## Недели 8–14 — Simple Vault (`students-vault-card`)
 
 | Папка | Неделя | Что реализовано |
 |---|---|---|
