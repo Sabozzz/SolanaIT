@@ -1,0 +1,13 @@
+[package]
+name = "solana-pubkey-cli"
+version = "0.1.0"
+edition = "2021"
+description = "CLI-утилита для работы с Solana Public Key: валидация, байтовое представление, вычисление PDA"
+
+[dependencies]
+# Парсинг аргументов командной строки с автоматической генерацией справки
+clap = { version = "4", features = ["derive"] }
+# Кодирование/декодирование Base58 (стандарт, используемый в Solana)
+bs58 = "0.5"
+# Тип Pubkey и функция find_program_address из SDK Solana
+solana-pubkey = { version = "2.2", features = ["curve25519"] }
